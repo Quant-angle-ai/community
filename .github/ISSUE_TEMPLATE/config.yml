@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Ask a question
+    url: https://github.com/Quant-angle-ai/community/discussions/categories/q-a
+    about: Q&A in Discussions

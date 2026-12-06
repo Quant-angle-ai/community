@@ -1,0 +1,10 @@
+name: Example / template / plugin proposal
+description: Propose something to add or list
+labels: [example]
+body:
+  - type: dropdown
+    attributes: {label: Type, options: [example, template, plugin, connector]}
+    validations: {required: true}
+  - type: textarea
+    attributes: {label: Describe it}
+    validations: {required: true}
